@@ -1,0 +1,12 @@
+prompt1
+
+@2d-grid-generator For '< input-file >' create four layered artpiece (with dimensions: '(125/3)mm' by '(63)mm').
+
+   Let the first layer be formed by a suitable geometric-best-fit prompt below (with a sequential 2 'token-hash of the bigint mapped to the full hex-colour spectrum')
+   Let the first layer be formed by a suitable geometric-best-fit prompt below (with a sequential 3 'token-hash of the bigint mapped to the full hex-colour spectrum')
+   Let the first layer be formed by a suitable geometric-best-fit prompt below (with a sequential 5 'token-hash of the bigint mapped to the full hex-colour spectrum')
+   Let the first layer be formed by a suitable geometric-best-fit prompt below (with a sequential 7 'token-hash of the bigint mapped to the full hex-colour spectrum')
+   
+note: increasing/decreasing the default geometry dimension of the artpiece template from the prompt-palette is permitted. Layer the four layers on top of each other with variable opacity values per layer so that all layers are visible.
+   
+14+ prompt-template-palete as defined by the '2d-grid-generator' plugin.
