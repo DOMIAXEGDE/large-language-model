@@ -1,0 +1,3848 @@
+{
+  "title": "120-entry functional-semantic core",
+  "version": "1.0",
+  "specification": "functional-semantic-system.md",
+  "note": "A schema catalog, not an executable inference engine. Relation definitions and inference guards are in the specification.",
+  "schemas": [
+    {
+      "id": "x000",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_0",
+          "B_0"
+        ]
+      },
+      "target_set": "C_0",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_0"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_0"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{0}\\; \\exists g\\in C_{0}:\\; R_{0}(f,g)",
+      "reading": "All 'a0' in 'b0' are relevant to 'c0': each source is relevant to at least one target."
+    },
+    {
+      "id": "x001",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_1",
+          "B_1"
+        ]
+      },
+      "target_set": "C_1",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_1"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_1"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{1}\\; \\forall g\\in C_{1}:\\; \\neg R_{0}(f,g)",
+      "reading": "All 'a1' in 'b1' are not relevant to 'c1': no source is relevant to any target."
+    },
+    {
+      "id": "x002",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_2",
+          "B_2"
+        ]
+      },
+      "target_set": "C_2",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_2"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_2"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{2}\\; \\forall g\\in C_{2}:\\; R_{0}(f,g)",
+      "reading": "Every member of S_2 is relevant to every member of C_2."
+    },
+    {
+      "id": "x003",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_3",
+          "B_3"
+        ]
+      },
+      "target_set": "C_3",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_3"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_3"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{3}\\; \\exists g\\in C_{3}:\\; R_{0}(f,g)",
+      "reading": "At least one member of S_3 is relevant to at least one member of C_3."
+    },
+    {
+      "id": "x004",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_4",
+          "B_4"
+        ]
+      },
+      "target_set": "C_4",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_4"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_4"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{4}\\; \\forall g\\in C_{4}:\\; R_{0}(f,g)",
+      "reading": "At least one member of S_4 is relevant to every member of C_4."
+    },
+    {
+      "id": "x005",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_5",
+          "B_5"
+        ]
+      },
+      "target_set": "C_5",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_5"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_5"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{5}\\; \\exists f\\in S_{5}:\\; R_{0}(f,g)",
+      "reading": "For every member of C_5, at least one member of S_5 is relevant to it."
+    },
+    {
+      "id": "x006",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_6",
+          "B_6"
+        ]
+      },
+      "target_set": "C_6",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_6"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_6"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{6}\\; \\forall f\\in S_{6}:\\; R_{0}(f,g)",
+      "reading": "There is a member of C_6 such that every member of S_6 is relevant to it."
+    },
+    {
+      "id": "x007",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_7",
+          "B_7"
+        ]
+      },
+      "target_set": "C_7",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_7"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_7"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{7}\\; \\exists g\\in C_{7}:\\; \\neg R_{0}(f,g)",
+      "reading": "For every f in S_7, there is a g in C_7 for which f is not relevant to g."
+    },
+    {
+      "id": "x008",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_8",
+          "B_8"
+        ]
+      },
+      "target_set": "C_8",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_8"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_8"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{8}\\; \\exists g\\in C_{8}:\\; \\neg R_{0}(f,g)",
+      "reading": "There are f in S_8 and g in C_8 for which f is not relevant to g."
+    },
+    {
+      "id": "x009",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_9",
+          "B_9"
+        ]
+      },
+      "target_set": "C_9",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_9"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_9"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{9}\\; \\forall g\\in C_{9}:\\; \\neg R_{0}(f,g)",
+      "reading": "There is an f in S_9 with no g in C_9 for which f is relevant to g."
+    },
+    {
+      "id": "x010",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_10",
+          "B_10"
+        ]
+      },
+      "target_set": "C_10",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_10"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_10"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{10}\\; \\exists f\\in S_{10}:\\; \\neg R_{0}(f,g)",
+      "reading": "For every g in C_10, there is an f in S_10 for which f is not relevant to g."
+    },
+    {
+      "id": "x011",
+      "relation": "relevant",
+      "relation_index": 0,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_11",
+          "B_11"
+        ]
+      },
+      "target_set": "C_11",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_11"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_11"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{11}\\; \\forall f\\in S_{11}:\\; \\neg R_{0}(f,g)",
+      "reading": "There is a g in C_11 with no f in S_11 for which f is relevant to g."
+    },
+    {
+      "id": "x012",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_12",
+          "B_12"
+        ]
+      },
+      "target_set": "C_12",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_12"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_12"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{12}\\; \\exists g\\in C_{12}:\\; R_{1}(f,g)",
+      "reading": "Every member of S_12 enables at least one member of C_12."
+    },
+    {
+      "id": "x013",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_13",
+          "B_13"
+        ]
+      },
+      "target_set": "C_13",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_13"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_13"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{13}\\; \\forall g\\in C_{13}:\\; \\neg R_{1}(f,g)",
+      "reading": "No member of S_13 enables any member of C_13."
+    },
+    {
+      "id": "x014",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_14",
+          "B_14"
+        ]
+      },
+      "target_set": "C_14",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_14"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_14"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{14}\\; \\forall g\\in C_{14}:\\; R_{1}(f,g)",
+      "reading": "Every member of S_14 enables every member of C_14."
+    },
+    {
+      "id": "x015",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_15",
+          "B_15"
+        ]
+      },
+      "target_set": "C_15",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_15"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_15"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{15}\\; \\exists g\\in C_{15}:\\; R_{1}(f,g)",
+      "reading": "At least one member of S_15 enables at least one member of C_15."
+    },
+    {
+      "id": "x016",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_16",
+          "B_16"
+        ]
+      },
+      "target_set": "C_16",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_16"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_16"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{16}\\; \\forall g\\in C_{16}:\\; R_{1}(f,g)",
+      "reading": "At least one member of S_16 enables every member of C_16."
+    },
+    {
+      "id": "x017",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_17",
+          "B_17"
+        ]
+      },
+      "target_set": "C_17",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_17"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_17"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{17}\\; \\exists f\\in S_{17}:\\; R_{1}(f,g)",
+      "reading": "For every member of C_17, at least one member of S_17 enables it."
+    },
+    {
+      "id": "x018",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_18",
+          "B_18"
+        ]
+      },
+      "target_set": "C_18",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_18"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_18"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{18}\\; \\forall f\\in S_{18}:\\; R_{1}(f,g)",
+      "reading": "There is a member of C_18 such that every member of S_18 enables it."
+    },
+    {
+      "id": "x019",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_19",
+          "B_19"
+        ]
+      },
+      "target_set": "C_19",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_19"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_19"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{19}\\; \\exists g\\in C_{19}:\\; \\neg R_{1}(f,g)",
+      "reading": "For every f in S_19, there is a g in C_19 for which f does not enable g."
+    },
+    {
+      "id": "x020",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_20",
+          "B_20"
+        ]
+      },
+      "target_set": "C_20",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_20"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_20"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{20}\\; \\exists g\\in C_{20}:\\; \\neg R_{1}(f,g)",
+      "reading": "There are f in S_20 and g in C_20 for which f does not enable g."
+    },
+    {
+      "id": "x021",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_21",
+          "B_21"
+        ]
+      },
+      "target_set": "C_21",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_21"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_21"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{21}\\; \\forall g\\in C_{21}:\\; \\neg R_{1}(f,g)",
+      "reading": "There is an f in S_21 with no g in C_21 for which f enables g."
+    },
+    {
+      "id": "x022",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_22",
+          "B_22"
+        ]
+      },
+      "target_set": "C_22",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_22"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_22"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{22}\\; \\exists f\\in S_{22}:\\; \\neg R_{1}(f,g)",
+      "reading": "For every g in C_22, there is an f in S_22 for which f does not enable g."
+    },
+    {
+      "id": "x023",
+      "relation": "enables",
+      "relation_index": 1,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_23",
+          "B_23"
+        ]
+      },
+      "target_set": "C_23",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_23"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_23"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{23}\\; \\forall f\\in S_{23}:\\; \\neg R_{1}(f,g)",
+      "reading": "There is a g in C_23 with no f in S_23 for which f enables g."
+    },
+    {
+      "id": "x024",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_24",
+          "B_24"
+        ]
+      },
+      "target_set": "C_24",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_24"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_24"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{24}\\; \\exists g\\in C_{24}:\\; R_{2}(f,g)",
+      "reading": "Every member of S_24 disables at least one member of C_24."
+    },
+    {
+      "id": "x025",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_25",
+          "B_25"
+        ]
+      },
+      "target_set": "C_25",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_25"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_25"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{25}\\; \\forall g\\in C_{25}:\\; \\neg R_{2}(f,g)",
+      "reading": "No member of S_25 disables any member of C_25."
+    },
+    {
+      "id": "x026",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_26",
+          "B_26"
+        ]
+      },
+      "target_set": "C_26",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_26"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_26"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{26}\\; \\forall g\\in C_{26}:\\; R_{2}(f,g)",
+      "reading": "Every member of S_26 disables every member of C_26."
+    },
+    {
+      "id": "x027",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_27",
+          "B_27"
+        ]
+      },
+      "target_set": "C_27",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_27"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_27"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{27}\\; \\exists g\\in C_{27}:\\; R_{2}(f,g)",
+      "reading": "At least one member of S_27 disables at least one member of C_27."
+    },
+    {
+      "id": "x028",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_28",
+          "B_28"
+        ]
+      },
+      "target_set": "C_28",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_28"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_28"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{28}\\; \\forall g\\in C_{28}:\\; R_{2}(f,g)",
+      "reading": "At least one member of S_28 disables every member of C_28."
+    },
+    {
+      "id": "x029",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_29",
+          "B_29"
+        ]
+      },
+      "target_set": "C_29",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_29"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_29"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{29}\\; \\exists f\\in S_{29}:\\; R_{2}(f,g)",
+      "reading": "For every member of C_29, at least one member of S_29 disables it."
+    },
+    {
+      "id": "x030",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_30",
+          "B_30"
+        ]
+      },
+      "target_set": "C_30",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_30"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_30"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{30}\\; \\forall f\\in S_{30}:\\; R_{2}(f,g)",
+      "reading": "There is a member of C_30 such that every member of S_30 disables it."
+    },
+    {
+      "id": "x031",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_31",
+          "B_31"
+        ]
+      },
+      "target_set": "C_31",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_31"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_31"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{31}\\; \\exists g\\in C_{31}:\\; \\neg R_{2}(f,g)",
+      "reading": "For every f in S_31, there is a g in C_31 for which f does not disable g."
+    },
+    {
+      "id": "x032",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_32",
+          "B_32"
+        ]
+      },
+      "target_set": "C_32",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_32"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_32"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{32}\\; \\exists g\\in C_{32}:\\; \\neg R_{2}(f,g)",
+      "reading": "There are f in S_32 and g in C_32 for which f does not disable g."
+    },
+    {
+      "id": "x033",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_33",
+          "B_33"
+        ]
+      },
+      "target_set": "C_33",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_33"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_33"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{33}\\; \\forall g\\in C_{33}:\\; \\neg R_{2}(f,g)",
+      "reading": "There is an f in S_33 with no g in C_33 for which f disables g."
+    },
+    {
+      "id": "x034",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_34",
+          "B_34"
+        ]
+      },
+      "target_set": "C_34",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_34"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_34"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{34}\\; \\exists f\\in S_{34}:\\; \\neg R_{2}(f,g)",
+      "reading": "For every g in C_34, there is an f in S_34 for which f does not disable g."
+    },
+    {
+      "id": "x035",
+      "relation": "disables",
+      "relation_index": 2,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_35",
+          "B_35"
+        ]
+      },
+      "target_set": "C_35",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_35"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_35"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{35}\\; \\forall f\\in S_{35}:\\; \\neg R_{2}(f,g)",
+      "reading": "There is a g in C_35 with no f in S_35 for which f disables g."
+    },
+    {
+      "id": "x036",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_36",
+          "B_36"
+        ]
+      },
+      "target_set": "C_36",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_36"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_36"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{36}\\; \\exists g\\in C_{36}:\\; R_{3}(f,g)",
+      "reading": "Every member of S_36 alters an outcome of at least one member of C_36."
+    },
+    {
+      "id": "x037",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_37",
+          "B_37"
+        ]
+      },
+      "target_set": "C_37",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_37"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_37"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{37}\\; \\forall g\\in C_{37}:\\; \\neg R_{3}(f,g)",
+      "reading": "No member of S_37 alters an outcome of any member of C_37."
+    },
+    {
+      "id": "x038",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_38",
+          "B_38"
+        ]
+      },
+      "target_set": "C_38",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_38"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_38"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{38}\\; \\forall g\\in C_{38}:\\; R_{3}(f,g)",
+      "reading": "Every member of S_38 alters an outcome of every member of C_38."
+    },
+    {
+      "id": "x039",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_39",
+          "B_39"
+        ]
+      },
+      "target_set": "C_39",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_39"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_39"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{39}\\; \\exists g\\in C_{39}:\\; R_{3}(f,g)",
+      "reading": "At least one member of S_39 alters an outcome of at least one member of C_39."
+    },
+    {
+      "id": "x040",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_40",
+          "B_40"
+        ]
+      },
+      "target_set": "C_40",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_40"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_40"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{40}\\; \\forall g\\in C_{40}:\\; R_{3}(f,g)",
+      "reading": "At least one member of S_40 alters an outcome of every member of C_40."
+    },
+    {
+      "id": "x041",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_41",
+          "B_41"
+        ]
+      },
+      "target_set": "C_41",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_41"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_41"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{41}\\; \\exists f\\in S_{41}:\\; R_{3}(f,g)",
+      "reading": "For every member of C_41, at least one member of S_41 alters an outcome of it."
+    },
+    {
+      "id": "x042",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_42",
+          "B_42"
+        ]
+      },
+      "target_set": "C_42",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_42"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_42"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{42}\\; \\forall f\\in S_{42}:\\; R_{3}(f,g)",
+      "reading": "There is a member of C_42 such that every member of S_42 alters an outcome of it."
+    },
+    {
+      "id": "x043",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_43",
+          "B_43"
+        ]
+      },
+      "target_set": "C_43",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_43"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_43"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{43}\\; \\exists g\\in C_{43}:\\; \\neg R_{3}(f,g)",
+      "reading": "For every f in S_43, there is a g in C_43 for which f does not alter any outcome of g."
+    },
+    {
+      "id": "x044",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_44",
+          "B_44"
+        ]
+      },
+      "target_set": "C_44",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_44"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_44"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{44}\\; \\exists g\\in C_{44}:\\; \\neg R_{3}(f,g)",
+      "reading": "There are f in S_44 and g in C_44 for which f does not alter any outcome of g."
+    },
+    {
+      "id": "x045",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_45",
+          "B_45"
+        ]
+      },
+      "target_set": "C_45",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_45"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_45"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{45}\\; \\forall g\\in C_{45}:\\; \\neg R_{3}(f,g)",
+      "reading": "There is an f in S_45 with no g in C_45 for which f alters an outcome of g."
+    },
+    {
+      "id": "x046",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_46",
+          "B_46"
+        ]
+      },
+      "target_set": "C_46",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_46"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_46"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{46}\\; \\exists f\\in S_{46}:\\; \\neg R_{3}(f,g)",
+      "reading": "For every g in C_46, there is an f in S_46 for which f does not alter any outcome of g."
+    },
+    {
+      "id": "x047",
+      "relation": "alters",
+      "relation_index": 3,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_47",
+          "B_47"
+        ]
+      },
+      "target_set": "C_47",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_47"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_47"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{47}\\; \\forall f\\in S_{47}:\\; \\neg R_{3}(f,g)",
+      "reading": "There is a g in C_47 with no f in S_47 for which f alters an outcome of g."
+    },
+    {
+      "id": "x048",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_48",
+          "B_48"
+        ]
+      },
+      "target_set": "C_48",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_48"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_48"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{48}\\; \\exists g\\in C_{48}:\\; R_{4}(f,g)",
+      "reading": "Every member of S_48 is input-covered by at least one member of C_48."
+    },
+    {
+      "id": "x049",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_49",
+          "B_49"
+        ]
+      },
+      "target_set": "C_49",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_49"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_49"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{49}\\; \\forall g\\in C_{49}:\\; \\neg R_{4}(f,g)",
+      "reading": "No member of S_49 is input-covered by any member of C_49."
+    },
+    {
+      "id": "x050",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_50",
+          "B_50"
+        ]
+      },
+      "target_set": "C_50",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_50"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_50"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{50}\\; \\forall g\\in C_{50}:\\; R_{4}(f,g)",
+      "reading": "Every member of S_50 is input-covered by every member of C_50."
+    },
+    {
+      "id": "x051",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_51",
+          "B_51"
+        ]
+      },
+      "target_set": "C_51",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_51"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_51"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{51}\\; \\exists g\\in C_{51}:\\; R_{4}(f,g)",
+      "reading": "At least one member of S_51 is input-covered by at least one member of C_51."
+    },
+    {
+      "id": "x052",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_52",
+          "B_52"
+        ]
+      },
+      "target_set": "C_52",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_52"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_52"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{52}\\; \\forall g\\in C_{52}:\\; R_{4}(f,g)",
+      "reading": "At least one member of S_52 is input-covered by every member of C_52."
+    },
+    {
+      "id": "x053",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_53",
+          "B_53"
+        ]
+      },
+      "target_set": "C_53",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_53"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_53"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{53}\\; \\exists f\\in S_{53}:\\; R_{4}(f,g)",
+      "reading": "For every member of C_53, at least one member of S_53 is input-covered by it."
+    },
+    {
+      "id": "x054",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_54",
+          "B_54"
+        ]
+      },
+      "target_set": "C_54",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_54"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_54"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{54}\\; \\forall f\\in S_{54}:\\; R_{4}(f,g)",
+      "reading": "There is a member of C_54 such that every member of S_54 is input-covered by it."
+    },
+    {
+      "id": "x055",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_55",
+          "B_55"
+        ]
+      },
+      "target_set": "C_55",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_55"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_55"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{55}\\; \\exists g\\in C_{55}:\\; \\neg R_{4}(f,g)",
+      "reading": "For every f in S_55, there is a g in C_55 for which f is not input-covered by g."
+    },
+    {
+      "id": "x056",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_56",
+          "B_56"
+        ]
+      },
+      "target_set": "C_56",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_56"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_56"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{56}\\; \\exists g\\in C_{56}:\\; \\neg R_{4}(f,g)",
+      "reading": "There are f in S_56 and g in C_56 for which f is not input-covered by g."
+    },
+    {
+      "id": "x057",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_57",
+          "B_57"
+        ]
+      },
+      "target_set": "C_57",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_57"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_57"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{57}\\; \\forall g\\in C_{57}:\\; \\neg R_{4}(f,g)",
+      "reading": "There is an f in S_57 with no g in C_57 for which f is input-covered by g."
+    },
+    {
+      "id": "x058",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_58",
+          "B_58"
+        ]
+      },
+      "target_set": "C_58",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_58"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_58"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{58}\\; \\exists f\\in S_{58}:\\; \\neg R_{4}(f,g)",
+      "reading": "For every g in C_58, there is an f in S_58 for which f is not input-covered by g."
+    },
+    {
+      "id": "x059",
+      "relation": "input_covered",
+      "relation_index": 4,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_59",
+          "B_59"
+        ]
+      },
+      "target_set": "C_59",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_59"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_59"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{59}\\; \\forall f\\in S_{59}:\\; \\neg R_{4}(f,g)",
+      "reading": "There is a g in C_59 with no f in S_59 for which f is input-covered by g."
+    },
+    {
+      "id": "x060",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_60",
+          "B_60"
+        ]
+      },
+      "target_set": "C_60",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_60"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_60"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{60}\\; \\exists g\\in C_{60}:\\; R_{5}(f,g)",
+      "reading": "Every member of S_60 is a restriction of at least one member of C_60."
+    },
+    {
+      "id": "x061",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_61",
+          "B_61"
+        ]
+      },
+      "target_set": "C_61",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_61"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_61"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{61}\\; \\forall g\\in C_{61}:\\; \\neg R_{5}(f,g)",
+      "reading": "No member of S_61 is a restriction of any member of C_61."
+    },
+    {
+      "id": "x062",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_62",
+          "B_62"
+        ]
+      },
+      "target_set": "C_62",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_62"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_62"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{62}\\; \\forall g\\in C_{62}:\\; R_{5}(f,g)",
+      "reading": "Every member of S_62 is a restriction of every member of C_62."
+    },
+    {
+      "id": "x063",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_63",
+          "B_63"
+        ]
+      },
+      "target_set": "C_63",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_63"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_63"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{63}\\; \\exists g\\in C_{63}:\\; R_{5}(f,g)",
+      "reading": "At least one member of S_63 is a restriction of at least one member of C_63."
+    },
+    {
+      "id": "x064",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_64",
+          "B_64"
+        ]
+      },
+      "target_set": "C_64",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_64"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_64"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{64}\\; \\forall g\\in C_{64}:\\; R_{5}(f,g)",
+      "reading": "At least one member of S_64 is a restriction of every member of C_64."
+    },
+    {
+      "id": "x065",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_65",
+          "B_65"
+        ]
+      },
+      "target_set": "C_65",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_65"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_65"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{65}\\; \\exists f\\in S_{65}:\\; R_{5}(f,g)",
+      "reading": "For every member of C_65, at least one member of S_65 is a restriction of it."
+    },
+    {
+      "id": "x066",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_66",
+          "B_66"
+        ]
+      },
+      "target_set": "C_66",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_66"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_66"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{66}\\; \\forall f\\in S_{66}:\\; R_{5}(f,g)",
+      "reading": "There is a member of C_66 such that every member of S_66 is a restriction of it."
+    },
+    {
+      "id": "x067",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_67",
+          "B_67"
+        ]
+      },
+      "target_set": "C_67",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_67"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_67"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{67}\\; \\exists g\\in C_{67}:\\; \\neg R_{5}(f,g)",
+      "reading": "For every f in S_67, there is a g in C_67 for which f is not a restriction of g."
+    },
+    {
+      "id": "x068",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_68",
+          "B_68"
+        ]
+      },
+      "target_set": "C_68",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_68"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_68"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{68}\\; \\exists g\\in C_{68}:\\; \\neg R_{5}(f,g)",
+      "reading": "There are f in S_68 and g in C_68 for which f is not a restriction of g."
+    },
+    {
+      "id": "x069",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_69",
+          "B_69"
+        ]
+      },
+      "target_set": "C_69",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_69"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_69"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{69}\\; \\forall g\\in C_{69}:\\; \\neg R_{5}(f,g)",
+      "reading": "There is an f in S_69 with no g in C_69 for which f is a restriction of g."
+    },
+    {
+      "id": "x070",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_70",
+          "B_70"
+        ]
+      },
+      "target_set": "C_70",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_70"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_70"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{70}\\; \\exists f\\in S_{70}:\\; \\neg R_{5}(f,g)",
+      "reading": "For every g in C_70, there is an f in S_70 for which f is not a restriction of g."
+    },
+    {
+      "id": "x071",
+      "relation": "restriction",
+      "relation_index": 5,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_71",
+          "B_71"
+        ]
+      },
+      "target_set": "C_71",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_71"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_71"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{71}\\; \\forall f\\in S_{71}:\\; \\neg R_{5}(f,g)",
+      "reading": "There is a g in C_71 with no f in S_71 for which f is a restriction of g."
+    },
+    {
+      "id": "x072",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_72",
+          "B_72"
+        ]
+      },
+      "target_set": "C_72",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_72"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_72"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{72}\\; \\exists g\\in C_{72}:\\; R_{6}(f,g)",
+      "reading": "Every member of S_72 conflicts with at least one member of C_72."
+    },
+    {
+      "id": "x073",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_73",
+          "B_73"
+        ]
+      },
+      "target_set": "C_73",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_73"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_73"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{73}\\; \\forall g\\in C_{73}:\\; \\neg R_{6}(f,g)",
+      "reading": "No member of S_73 conflicts with any member of C_73."
+    },
+    {
+      "id": "x074",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_74",
+          "B_74"
+        ]
+      },
+      "target_set": "C_74",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_74"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_74"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{74}\\; \\forall g\\in C_{74}:\\; R_{6}(f,g)",
+      "reading": "Every member of S_74 conflicts with every member of C_74."
+    },
+    {
+      "id": "x075",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_75",
+          "B_75"
+        ]
+      },
+      "target_set": "C_75",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_75"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_75"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{75}\\; \\exists g\\in C_{75}:\\; R_{6}(f,g)",
+      "reading": "At least one member of S_75 conflicts with at least one member of C_75."
+    },
+    {
+      "id": "x076",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_76",
+          "B_76"
+        ]
+      },
+      "target_set": "C_76",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_76"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_76"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{76}\\; \\forall g\\in C_{76}:\\; R_{6}(f,g)",
+      "reading": "At least one member of S_76 conflicts with every member of C_76."
+    },
+    {
+      "id": "x077",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_77",
+          "B_77"
+        ]
+      },
+      "target_set": "C_77",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_77"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_77"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{77}\\; \\exists f\\in S_{77}:\\; R_{6}(f,g)",
+      "reading": "For every member of C_77, at least one member of S_77 conflicts with it."
+    },
+    {
+      "id": "x078",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_78",
+          "B_78"
+        ]
+      },
+      "target_set": "C_78",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_78"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_78"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{78}\\; \\forall f\\in S_{78}:\\; R_{6}(f,g)",
+      "reading": "There is a member of C_78 such that every member of S_78 conflicts with it."
+    },
+    {
+      "id": "x079",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_79",
+          "B_79"
+        ]
+      },
+      "target_set": "C_79",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_79"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_79"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{79}\\; \\exists g\\in C_{79}:\\; \\neg R_{6}(f,g)",
+      "reading": "For every f in S_79, there is a g in C_79 for which f does not conflict with g."
+    },
+    {
+      "id": "x080",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_80",
+          "B_80"
+        ]
+      },
+      "target_set": "C_80",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_80"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_80"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{80}\\; \\exists g\\in C_{80}:\\; \\neg R_{6}(f,g)",
+      "reading": "There are f in S_80 and g in C_80 for which f does not conflict with g."
+    },
+    {
+      "id": "x081",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_81",
+          "B_81"
+        ]
+      },
+      "target_set": "C_81",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_81"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_81"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{81}\\; \\forall g\\in C_{81}:\\; \\neg R_{6}(f,g)",
+      "reading": "There is an f in S_81 with no g in C_81 for which f conflicts with g."
+    },
+    {
+      "id": "x082",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_82",
+          "B_82"
+        ]
+      },
+      "target_set": "C_82",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_82"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_82"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{82}\\; \\exists f\\in S_{82}:\\; \\neg R_{6}(f,g)",
+      "reading": "For every g in C_82, there is an f in S_82 for which f does not conflict with g."
+    },
+    {
+      "id": "x083",
+      "relation": "conflicts",
+      "relation_index": 6,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_83",
+          "B_83"
+        ]
+      },
+      "target_set": "C_83",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_83"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_83"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{83}\\; \\forall f\\in S_{83}:\\; \\neg R_{6}(f,g)",
+      "reading": "There is a g in C_83 with no f in S_83 for which f conflicts with g."
+    },
+    {
+      "id": "x084",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_84",
+          "B_84"
+        ]
+      },
+      "target_set": "C_84",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_84"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_84"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{84}\\; \\exists g\\in C_{84}:\\; R_{7}(f,g)",
+      "reading": "Every member of S_84 can feed into at least one member of C_84."
+    },
+    {
+      "id": "x085",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_85",
+          "B_85"
+        ]
+      },
+      "target_set": "C_85",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_85"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_85"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{85}\\; \\forall g\\in C_{85}:\\; \\neg R_{7}(f,g)",
+      "reading": "No member of S_85 can feed into any member of C_85."
+    },
+    {
+      "id": "x086",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_86",
+          "B_86"
+        ]
+      },
+      "target_set": "C_86",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_86"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_86"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{86}\\; \\forall g\\in C_{86}:\\; R_{7}(f,g)",
+      "reading": "Every member of S_86 can feed into every member of C_86."
+    },
+    {
+      "id": "x087",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_87",
+          "B_87"
+        ]
+      },
+      "target_set": "C_87",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_87"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_87"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{87}\\; \\exists g\\in C_{87}:\\; R_{7}(f,g)",
+      "reading": "At least one member of S_87 can feed into at least one member of C_87."
+    },
+    {
+      "id": "x088",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_88",
+          "B_88"
+        ]
+      },
+      "target_set": "C_88",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_88"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_88"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{88}\\; \\forall g\\in C_{88}:\\; R_{7}(f,g)",
+      "reading": "At least one member of S_88 can feed into every member of C_88."
+    },
+    {
+      "id": "x089",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_89",
+          "B_89"
+        ]
+      },
+      "target_set": "C_89",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_89"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_89"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{89}\\; \\exists f\\in S_{89}:\\; R_{7}(f,g)",
+      "reading": "For every member of C_89, at least one member of S_89 can feed into it."
+    },
+    {
+      "id": "x090",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_90",
+          "B_90"
+        ]
+      },
+      "target_set": "C_90",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_90"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_90"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{90}\\; \\forall f\\in S_{90}:\\; R_{7}(f,g)",
+      "reading": "There is a member of C_90 such that every member of S_90 can feed into it."
+    },
+    {
+      "id": "x091",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_91",
+          "B_91"
+        ]
+      },
+      "target_set": "C_91",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_91"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_91"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{91}\\; \\exists g\\in C_{91}:\\; \\neg R_{7}(f,g)",
+      "reading": "For every f in S_91, there is a g in C_91 for which f cannot feed into g."
+    },
+    {
+      "id": "x092",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_92",
+          "B_92"
+        ]
+      },
+      "target_set": "C_92",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_92"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_92"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{92}\\; \\exists g\\in C_{92}:\\; \\neg R_{7}(f,g)",
+      "reading": "There are f in S_92 and g in C_92 for which f cannot feed into g."
+    },
+    {
+      "id": "x093",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_93",
+          "B_93"
+        ]
+      },
+      "target_set": "C_93",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_93"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_93"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{93}\\; \\forall g\\in C_{93}:\\; \\neg R_{7}(f,g)",
+      "reading": "There is an f in S_93 with no g in C_93 for which f can feed into g."
+    },
+    {
+      "id": "x094",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_94",
+          "B_94"
+        ]
+      },
+      "target_set": "C_94",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_94"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_94"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{94}\\; \\exists f\\in S_{94}:\\; \\neg R_{7}(f,g)",
+      "reading": "For every g in C_94, there is an f in S_94 for which f cannot feed into g."
+    },
+    {
+      "id": "x095",
+      "relation": "can_feed",
+      "relation_index": 7,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_95",
+          "B_95"
+        ]
+      },
+      "target_set": "C_95",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_95"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_95"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{95}\\; \\forall f\\in S_{95}:\\; \\neg R_{7}(f,g)",
+      "reading": "There is a g in C_95 with no f in S_95 for which f can feed into g."
+    },
+    {
+      "id": "x096",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_96",
+          "B_96"
+        ]
+      },
+      "target_set": "C_96",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_96"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_96"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{96}\\; \\exists g\\in C_{96}:\\; R_{8}(f,g)",
+      "reading": "Every member of S_96 safely feeds into at least one member of C_96."
+    },
+    {
+      "id": "x097",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_97",
+          "B_97"
+        ]
+      },
+      "target_set": "C_97",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_97"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_97"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{97}\\; \\forall g\\in C_{97}:\\; \\neg R_{8}(f,g)",
+      "reading": "No member of S_97 safely feeds into any member of C_97."
+    },
+    {
+      "id": "x098",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_98",
+          "B_98"
+        ]
+      },
+      "target_set": "C_98",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_98"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_98"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{98}\\; \\forall g\\in C_{98}:\\; R_{8}(f,g)",
+      "reading": "Every member of S_98 safely feeds into every member of C_98."
+    },
+    {
+      "id": "x099",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_99",
+          "B_99"
+        ]
+      },
+      "target_set": "C_99",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_99"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_99"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{99}\\; \\exists g\\in C_{99}:\\; R_{8}(f,g)",
+      "reading": "At least one member of S_99 safely feeds into at least one member of C_99."
+    },
+    {
+      "id": "x100",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_100",
+          "B_100"
+        ]
+      },
+      "target_set": "C_100",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_100"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_100"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{100}\\; \\forall g\\in C_{100}:\\; R_{8}(f,g)",
+      "reading": "At least one member of S_100 safely feeds into every member of C_100."
+    },
+    {
+      "id": "x101",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_101",
+          "B_101"
+        ]
+      },
+      "target_set": "C_101",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_101"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_101"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{101}\\; \\exists f\\in S_{101}:\\; R_{8}(f,g)",
+      "reading": "For every member of C_101, at least one member of S_101 safely feeds into it."
+    },
+    {
+      "id": "x102",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_102",
+          "B_102"
+        ]
+      },
+      "target_set": "C_102",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_102"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_102"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{102}\\; \\forall f\\in S_{102}:\\; R_{8}(f,g)",
+      "reading": "There is a member of C_102 such that every member of S_102 safely feeds into it."
+    },
+    {
+      "id": "x103",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_103",
+          "B_103"
+        ]
+      },
+      "target_set": "C_103",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_103"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_103"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{103}\\; \\exists g\\in C_{103}:\\; \\neg R_{8}(f,g)",
+      "reading": "For every f in S_103, there is a g in C_103 for which f does not safely feed into g."
+    },
+    {
+      "id": "x104",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_104",
+          "B_104"
+        ]
+      },
+      "target_set": "C_104",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_104"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_104"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{104}\\; \\exists g\\in C_{104}:\\; \\neg R_{8}(f,g)",
+      "reading": "There are f in S_104 and g in C_104 for which f does not safely feed into g."
+    },
+    {
+      "id": "x105",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_105",
+          "B_105"
+        ]
+      },
+      "target_set": "C_105",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_105"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_105"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{105}\\; \\forall g\\in C_{105}:\\; \\neg R_{8}(f,g)",
+      "reading": "There is an f in S_105 with no g in C_105 for which f safely feeds into g."
+    },
+    {
+      "id": "x106",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_106",
+          "B_106"
+        ]
+      },
+      "target_set": "C_106",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_106"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_106"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{106}\\; \\exists f\\in S_{106}:\\; \\neg R_{8}(f,g)",
+      "reading": "For every g in C_106, there is an f in S_106 for which f does not safely feed into g."
+    },
+    {
+      "id": "x107",
+      "relation": "safely_feeds",
+      "relation_index": 8,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_107",
+          "B_107"
+        ]
+      },
+      "target_set": "C_107",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_107"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_107"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{107}\\; \\forall f\\in S_{107}:\\; \\neg R_{8}(f,g)",
+      "reading": "There is a g in C_107 with no f in S_107 for which f safely feeds into g."
+    },
+    {
+      "id": "x108",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 0,
+      "source_set": {
+        "intersection": [
+          "A_108",
+          "B_108"
+        ]
+      },
+      "target_set": "C_108",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_108"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_108"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{108}\\; \\exists g\\in C_{108}:\\; R_{9}(f,g)",
+      "reading": "Every member of S_108 commutes with at least one member of C_108."
+    },
+    {
+      "id": "x109",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 1,
+      "source_set": {
+        "intersection": [
+          "A_109",
+          "B_109"
+        ]
+      },
+      "target_set": "C_109",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_109"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_109"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{109}\\; \\forall g\\in C_{109}:\\; \\neg R_{9}(f,g)",
+      "reading": "No member of S_109 commutes with any member of C_109."
+    },
+    {
+      "id": "x110",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 2,
+      "source_set": {
+        "intersection": [
+          "A_110",
+          "B_110"
+        ]
+      },
+      "target_set": "C_110",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_110"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_110"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{110}\\; \\forall g\\in C_{110}:\\; R_{9}(f,g)",
+      "reading": "Every member of S_110 commutes with every member of C_110."
+    },
+    {
+      "id": "x111",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 3,
+      "source_set": {
+        "intersection": [
+          "A_111",
+          "B_111"
+        ]
+      },
+      "target_set": "C_111",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_111"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_111"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{111}\\; \\exists g\\in C_{111}:\\; R_{9}(f,g)",
+      "reading": "At least one member of S_111 commutes with at least one member of C_111."
+    },
+    {
+      "id": "x112",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 4,
+      "source_set": {
+        "intersection": [
+          "A_112",
+          "B_112"
+        ]
+      },
+      "target_set": "C_112",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_112"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_112"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{112}\\; \\forall g\\in C_{112}:\\; R_{9}(f,g)",
+      "reading": "At least one member of S_112 commutes with every member of C_112."
+    },
+    {
+      "id": "x113",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 5,
+      "source_set": {
+        "intersection": [
+          "A_113",
+          "B_113"
+        ]
+      },
+      "target_set": "C_113",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_113"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_113"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{113}\\; \\exists f\\in S_{113}:\\; R_{9}(f,g)",
+      "reading": "For every member of C_113, at least one member of S_113 commutes with it."
+    },
+    {
+      "id": "x114",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 6,
+      "source_set": {
+        "intersection": [
+          "A_114",
+          "B_114"
+        ]
+      },
+      "target_set": "C_114",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_114"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_114"
+        }
+      ],
+      "positive_literal": true,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{114}\\; \\forall f\\in S_{114}:\\; R_{9}(f,g)",
+      "reading": "There is a member of C_114 such that every member of S_114 commutes with it."
+    },
+    {
+      "id": "x115",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 7,
+      "source_set": {
+        "intersection": [
+          "A_115",
+          "B_115"
+        ]
+      },
+      "target_set": "C_115",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_115"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_115"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall f\\in S_{115}\\; \\exists g\\in C_{115}:\\; \\neg R_{9}(f,g)",
+      "reading": "For every f in S_115, there is a g in C_115 for which f does not commute with g."
+    },
+    {
+      "id": "x116",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 8,
+      "source_set": {
+        "intersection": [
+          "A_116",
+          "B_116"
+        ]
+      },
+      "target_set": "C_116",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_116"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_116"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{116}\\; \\exists g\\in C_{116}:\\; \\neg R_{9}(f,g)",
+      "reading": "There are f in S_116 and g in C_116 for which f does not commute with g."
+    },
+    {
+      "id": "x117",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 9,
+      "source_set": {
+        "intersection": [
+          "A_117",
+          "B_117"
+        ]
+      },
+      "target_set": "C_117",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_117"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_117"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists f\\in S_{117}\\; \\forall g\\in C_{117}:\\; \\neg R_{9}(f,g)",
+      "reading": "There is an f in S_117 with no g in C_117 for which f commutes with g."
+    },
+    {
+      "id": "x118",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 10,
+      "source_set": {
+        "intersection": [
+          "A_118",
+          "B_118"
+        ]
+      },
+      "target_set": "C_118",
+      "prefix": [
+        {
+          "quantifier": "forall",
+          "variable": "g",
+          "scope": "C_118"
+        },
+        {
+          "quantifier": "exists",
+          "variable": "f",
+          "scope": "S_118"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\forall g\\in C_{118}\\; \\exists f\\in S_{118}:\\; \\neg R_{9}(f,g)",
+      "reading": "For every g in C_118, there is an f in S_118 for which f does not commute with g."
+    },
+    {
+      "id": "x119",
+      "relation": "commutes",
+      "relation_index": 9,
+      "form_index": 11,
+      "source_set": {
+        "intersection": [
+          "A_119",
+          "B_119"
+        ]
+      },
+      "target_set": "C_119",
+      "prefix": [
+        {
+          "quantifier": "exists",
+          "variable": "g",
+          "scope": "C_119"
+        },
+        {
+          "quantifier": "forall",
+          "variable": "f",
+          "scope": "S_119"
+        }
+      ],
+      "positive_literal": false,
+      "arguments": [
+        "f",
+        "g"
+      ],
+      "formula_latex": "\\exists g\\in C_{119}\\; \\forall f\\in S_{119}:\\; \\neg R_{9}(f,g)",
+      "reading": "There is a g in C_119 with no f in S_119 for which f commutes with g."
+    }
+  ]
+}
